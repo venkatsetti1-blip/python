@@ -1,0 +1,4 @@
+a=int(input("enter the num"))
+b=int(input("enter the num"))
+c=a+b
+print("the sum is:",c)

@@ -1,0 +1,6 @@
+a=int(input("enter the value:"))
+b=int(input("enter the value:"))
+c=int(input("enter the value:"))
+print("the value of a<b and a<c is:",a<b and a<c)
+print("the value of a<b or a<c is:",a<b and a<c)
+print("the value of not(a<b) is:",not(a<b))
